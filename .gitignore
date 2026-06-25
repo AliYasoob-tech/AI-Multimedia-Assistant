@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv/
+.env
+
+# Project Specific 
+downloads/
+vector_db/
+Backup/
